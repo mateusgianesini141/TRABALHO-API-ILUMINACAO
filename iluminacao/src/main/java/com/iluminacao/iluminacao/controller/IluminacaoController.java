@@ -3,17 +3,16 @@ package com.iluminacao.iluminacao.controller;
 import com.iluminacao.iluminacao.DTO.IluminacaoRequestDTO;
 import com.iluminacao.iluminacao.DTO.IluminacaoResponseDTO;
 
-import service.IluminacaoService;
-    
 
 @RestController
-@RequestMapping("/iluminacao")
-public class IluminacaoController { 
+@RequestMapping("/api/iluminacao")
+@CrossOrigin(origins = "*")
+public class IluminacaoController {
 
-    private final IluminacaoService iluminacaoService;
+    private final service.IluminacaoService iluminacaoService;
 
     // Injeção de dependência
-    public IluminacaoController(IluminacaoService iluminacaoService) {
+    public IluminacaoController(service.IluminacaoService iluminacaoService) {
         this.iluminacaoService = iluminacaoService;
     }
 
@@ -22,5 +21,3 @@ public class IluminacaoController {
         return iluminacaoService.calcularIluminacao(request);
     }
 }
-
-    

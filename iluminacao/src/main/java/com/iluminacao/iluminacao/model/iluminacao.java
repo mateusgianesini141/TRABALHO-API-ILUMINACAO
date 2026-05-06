@@ -19,7 +19,9 @@ public class iluminacao {
   
     
     // Construtores, Getters e Setters
-    public iluminacao() {}
+    public iluminacao() {
+        
+    }
 
     public Long getId() {
         return id;

@@ -63,4 +63,7 @@ public class IluminacaoService {
         // TODO Auto-generated method stub
         throw new UnsupportedOperationException("Unimplemented method 'calcularIluminacao'");
     }
+
+    
+
 }
